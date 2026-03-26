@@ -1,0 +1,14 @@
+streamlit>=1.43
+torch>=2.11
+transformers[torch]>=4.40
+datasets>=2.18
+accelerate>=0.30
+scikit-learn>=1.4,<1.8
+matplotlib>=3.8,<3.11
+seaborn>=0.13
+deep-translator>=1.11
+duckdb>=1.0
+ray[serve]>=2.9
+fastapi>=0.110
+uvicorn[standard]>=0.30
+packaging>=24.0

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+
+.training_status.json
+.training_stop
+.serve_api.pid
+.serve_api.log
+
+models/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.DS_Store
